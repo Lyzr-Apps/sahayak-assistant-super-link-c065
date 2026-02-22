@@ -1,0 +1,74 @@
+{
+  "agent_name": "Village Analytics Agent",
+  "agent_id": "699aa226e0f4d17f2c6aee56",
+  "description": "Generates scheme coverage analytics and district-wise insights for admin users",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "summary": {
+      "total_users": "number",
+      "schemes_covered": "number",
+      "coverage_percentage": "number",
+      "eligible_not_applied": "number",
+      "districts_covered": "number"
+    },
+    "district_analytics": [
+      {
+        "district": "string",
+        "coverage": "number",
+        "applications": "number",
+        "gap": "number"
+      }
+    ],
+    "underutilized_schemes": [
+      {
+        "scheme_name": "string",
+        "eligible_count": "number",
+        "applied_count": "number",
+        "utilization_rate": "number"
+      }
+    ],
+    "recommendations": [
+      "string"
+    ],
+    "report_text": "string"
+  },
+  "example_response": {
+    "summary": {
+      "total_users": 0,
+      "schemes_covered": 0,
+      "coverage_percentage": 0,
+      "eligible_not_applied": 0,
+      "districts_covered": 0
+    },
+    "district_analytics": [
+      {
+        "district": "sample string",
+        "coverage": 0,
+        "applications": 0,
+        "gap": 0
+      }
+    ],
+    "underutilized_schemes": [
+      {
+        "scheme_name": "sample string",
+        "eligible_count": 0,
+        "applied_count": 0,
+        "utilization_rate": 0
+      }
+    ],
+    "recommendations": [
+      "sample string"
+    ],
+    "report_text": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

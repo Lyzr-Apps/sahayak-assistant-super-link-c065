@@ -1,0 +1,62 @@
+{
+  "agent_name": "Sahayak Orchestrator",
+  "agent_id": "699aa20d524b96c0c11e1cdd",
+  "description": "Central coordinator that routes user queries to specialized sub-agents and aggregates results",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "intent_detected": "string",
+    "agents_used": [
+      "string"
+    ],
+    "response_text": "string",
+    "scheme_cards": [
+      {
+        "scheme_name": "string",
+        "status": "string",
+        "amount": "string",
+        "benefits": "string",
+        "confidence": "number",
+        "category": "string"
+      }
+    ],
+    "action_items": [
+      "string"
+    ],
+    "follow_up_suggestions": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "intent_detected": "sample string",
+    "agents_used": [
+      "sample string"
+    ],
+    "response_text": "sample string",
+    "scheme_cards": [
+      {
+        "scheme_name": "sample string",
+        "status": "sample string",
+        "amount": "sample string",
+        "benefits": "sample string",
+        "confidence": 0,
+        "category": "sample string"
+      }
+    ],
+    "action_items": [
+      "sample string"
+    ],
+    "follow_up_suggestions": [
+      "sample string"
+    ]
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

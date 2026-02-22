@@ -1,0 +1,43 @@
+{
+  "workflow": {
+    "nodes": [
+      { "id": "input_node", "type": "Input", "label": "User Query", "nodeCategory": "input" },
+      { "id": "orchestrator", "type": "Agent", "label": "Sahayak Orchestrator", "nodeCategory": "agent", "agent_id": "699aa20d524b96c0c11e1cdd" },
+      { "id": "eligibility_agent", "type": "Agent", "label": "Eligibility Agent", "nodeCategory": "agent", "agent_id": "699aa1e207441b9b9ccdfd04" },
+      { "id": "life_event_agent", "type": "Agent", "label": "Life Event Trigger Agent", "nodeCategory": "agent", "agent_id": "699aa1e35c51ba0c6ba1b237" },
+      { "id": "document_agent", "type": "Agent", "label": "Document Readiness Agent", "nodeCategory": "agent", "agent_id": "699aa1e35c51ba0c6ba1b239" },
+      { "id": "comparison_agent", "type": "Agent", "label": "Scheme Comparison Agent", "nodeCategory": "agent", "agent_id": "699aa1e3adf9a88c8206a77e" },
+      { "id": "hyperlocal_agent", "type": "Agent", "label": "Hyperlocal Scheme Finder", "nodeCategory": "agent", "agent_id": "699aa1e4dd556abc9a926dc5" },
+      { "id": "missed_benefits_agent", "type": "Agent", "label": "Missed Benefits Detector", "nodeCategory": "agent", "agent_id": "699aa1e4e0f4d17f2c6aee4f" },
+      { "id": "scam_detector_agent", "type": "Agent", "label": "Scam Detector Agent", "nodeCategory": "agent", "agent_id": "699aa1e407441b9b9ccdfd06" },
+      { "id": "research_agent", "type": "Agent", "label": "Scheme Research Agent", "nodeCategory": "agent", "agent_id": "699aa1f507441b9b9ccdfd0a" },
+      { "id": "voice_assistant", "type": "Agent", "label": "Multilingual Voice Assistant", "nodeCategory": "agent", "agent_id": "699aa226f2add1de83c491b5" },
+      { "id": "analytics_agent", "type": "Agent", "label": "Village Analytics Agent", "nodeCategory": "agent", "agent_id": "699aa226e0f4d17f2c6aee56" },
+      { "id": "output_node", "type": "Output", "label": "Response", "nodeCategory": "end" }
+    ],
+    "edges": [
+      { "source": "input_node", "target": "orchestrator" },
+      { "source": "orchestrator", "target": "eligibility_agent" },
+      { "source": "orchestrator", "target": "life_event_agent" },
+      { "source": "orchestrator", "target": "document_agent" },
+      { "source": "orchestrator", "target": "comparison_agent" },
+      { "source": "orchestrator", "target": "hyperlocal_agent" },
+      { "source": "orchestrator", "target": "missed_benefits_agent" },
+      { "source": "orchestrator", "target": "scam_detector_agent" },
+      { "source": "orchestrator", "target": "research_agent" },
+      { "source": "orchestrator", "target": "output_node" },
+      { "source": "input_node", "target": "voice_assistant" },
+      { "source": "input_node", "target": "analytics_agent" },
+      { "source": "voice_assistant", "target": "output_node" },
+      { "source": "analytics_agent", "target": "output_node" },
+      { "source": "eligibility_agent", "target": "orchestrator" },
+      { "source": "life_event_agent", "target": "orchestrator" },
+      { "source": "document_agent", "target": "orchestrator" },
+      { "source": "comparison_agent", "target": "orchestrator" },
+      { "source": "hyperlocal_agent", "target": "orchestrator" },
+      { "source": "missed_benefits_agent", "target": "orchestrator" },
+      { "source": "scam_detector_agent", "target": "orchestrator" },
+      { "source": "research_agent", "target": "orchestrator" }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "orchestrator_id": "699aa20d524b96c0c11e1cdd",
+  "eligibility_agent_id": "699aa1e207441b9b9ccdfd04",
+  "life_event_agent_id": "699aa1e35c51ba0c6ba1b237",
+  "document_agent_id": "699aa1e35c51ba0c6ba1b239",
+  "comparison_agent_id": "699aa1e3adf9a88c8206a77e",
+  "hyperlocal_agent_id": "699aa1e4dd556abc9a926dc5",
+  "missed_benefits_agent_id": "699aa1e4e0f4d17f2c6aee4f",
+  "scam_detector_agent_id": "699aa1e407441b9b9ccdfd06",
+  "research_agent_id": "699aa1f507441b9b9ccdfd0a",
+  "voice_assistant_id": "699aa226f2add1de83c491b5",
+  "analytics_agent_id": "699aa226e0f4d17f2c6aee56",
+  "rag_id": "699aa1a03dc9e9e5282826db",
+  "rag_name": "govt_schemes_kb"
+}

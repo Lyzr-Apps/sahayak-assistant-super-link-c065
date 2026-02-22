@@ -1,0 +1,8 @@
+{
+  "agent_name": "Multilingual Voice Assistant",
+  "agent_id": "699aa226f2add1de83c491b5",
+  "description": "Voice-based interaction handler with speech-to-text and text-to-speech in English, Hindi, and Telugu",
+  "agent_type": "voice",
+  "accessor": "websocket",
+  "auto_generated": true
+}
