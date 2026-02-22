@@ -5,17 +5,16 @@ import {
   FiMessageSquare, FiGrid, FiNavigation, FiUser, FiBarChart2,
   FiSend, FiMic, FiMicOff, FiUpload, FiDownload, FiTrash2,
   FiCheck, FiX, FiAlertTriangle, FiShield, FiSearch,
-  FiChevronRight, FiRefreshCw, FiFile, FiPlus, FiFilter,
-  FiPhone, FiPhoneOff, FiClock, FiMapPin, FiDollarSign,
-  FiBookmark, FiInfo, FiStar, FiActivity, FiAward,
-  FiHeart, FiTrendingUp, FiUsers, FiLayers, FiGlobe
+  FiChevronRight, FiRefreshCw, FiFile,
+  FiPhoneOff, FiClock, FiMapPin, FiDollarSign,
+  FiBookmark, FiStar, FiActivity, FiAward,
+  FiTrendingUp, FiUsers, FiLayers, FiGlobe
 } from 'react-icons/fi'
 import {
-  MdCompareArrows, MdOutlineDocumentScanner, MdFamilyRestroom,
-  MdOutlineEventNote
+  MdCompareArrows, MdOutlineDocumentScanner, MdFamilyRestroom
 } from 'react-icons/md'
 import { BiTargetLock } from 'react-icons/bi'
-import { callAIAgent, uploadFiles } from '@/lib/aiAgent'
+import { callAIAgent } from '@/lib/aiAgent'
 import {
   uploadAndTrainDocument,
   getDocuments,
